@@ -1,0 +1,165 @@
+
+/* Logseq Concept Bundle Exporter Styles */
+
+.cbe-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 999; /* High Z-index to sit on top of Logseq */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(2px);
+}
+
+.cbe-modal {
+  background-color: var(--ls-secondary-background-color, #fff);
+  color: var(--ls-primary-text-color, #333);
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 500px;
+  font-family: var(--ls-font-family, sans-serif);
+  border: 1px solid var(--ls-border-color, #ccc);
+}
+
+.cbe-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: var(--ls-primary-text-color);
+}
+
+.cbe-field-group {
+  margin-bottom: 1rem;
+}
+
+.cbe-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+  color: var(--ls-secondary-text-color, #666);
+}
+
+.cbe-input, .cbe-select {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid var(--ls-border-color, #ddd);
+  border-radius: 4px;
+  background-color: var(--ls-primary-background-color, #fff);
+  color: var(--ls-primary-text-color);
+  font-size: 0.9rem;
+}
+
+.cbe-input:focus, .cbe-select:focus {
+  outline: 2px solid var(--ls-link-text-color, #007bff);
+  border-color: transparent;
+}
+
+.cbe-row {
+  display: flex;
+  gap: 1rem;
+}
+
+.cbe-col {
+  flex: 1;
+}
+
+.cbe-checkbox-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cbe-mode-buttons {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.cbe-btn-mode {
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  border: 1px solid var(--ls-border-color);
+  background-color: var(--ls-primary-background-color);
+  color: var(--ls-primary-text-color);
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.cbe-btn-mode.active {
+  background-color: var(--ls-link-text-color, #007bff);
+  color: #fff;
+  border-color: var(--ls-link-text-color);
+}
+
+.cbe-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.cbe-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.cbe-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cbe-btn-secondary {
+  background-color: transparent;
+  border: 1px solid var(--ls-border-color);
+  color: var(--ls-primary-text-color);
+}
+
+.cbe-btn-secondary:hover {
+  background-color: var(--ls-tertiary-background-color, #f5f5f5);
+}
+
+.cbe-btn-primary {
+  background-color: var(--ls-link-text-color, #007bff);
+  color: #fff;
+  border: none;
+}
+
+.cbe-btn-primary:hover {
+  opacity: 0.9;
+}
+
+.cbe-status {
+  margin-top: 1rem;
+  padding: 0.5rem;
+  background-color: var(--ls-tertiary-background-color, #f0f0f0);
+  border-radius: 4px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--ls-secondary-text-color);
+}
+
+.cbe-hint {
+  font-size: 0.78rem;
+  color: var(--ls-secondary-text-color, #888);
+  margin-top: 0.35rem;
+}
+
+/* Off-screen container used by html2canvas for PDF rendering */
+.cbe-pdf-container {
+  position: fixed;
+  top: 0;
+  left: -9999px;
+  width: 794px;
+  background: #ffffff;
+}

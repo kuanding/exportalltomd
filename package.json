@@ -1,0 +1,48 @@
+{
+  "name": "logseq-concept-bundle-exporter",
+  "version": "0.0.1",
+  "description": "Export linked Logseq pages into traceable Markdown/PDF concept bundles for LLM workflows.",
+  "author": "Mick Huang (https://www.mickhuang.com)",
+  "homepage": "https://www.mickhuang.com",
+  "keywords": [
+    "logseq",
+    "logseq-plugin",
+    "markdown",
+    "pdf",
+    "export",
+    "llm",
+    "knowledge-management"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "overrides": {
+    "@logseq/libs": {
+      "dompurify": "3.4.11",
+      "lodash-es": "4.18.1"
+    }
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@logseq/libs": "^0.3.4",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@vitejs/plugin-react": "^6.0.3",
+    "typescript": "^5.2.2",
+    "vite": "^8.1.0"
+  },
+  "logseq": {
+    "main": "dist/index.html",
+    "id": "_y00y4ujqz"
+  }
+}
